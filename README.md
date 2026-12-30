@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Samyak122/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Samyak122/Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Samyak122/Leetcode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Samyak122/Leetcode/tree/master/0367-valid-perfect-square) |
 | [1201-ugly-number-iii](https://github.com/Samyak122/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1518-water-bottles](https://github.com/Samyak122/Leetcode/tree/master/1518-water-bottles) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Samyak122/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Samyak122/Leetcode/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Samyak122/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Samyak122/Leetcode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Samyak122/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/Samyak122/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Samyak122/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1201-ugly-number-iii](https://github.com/Samyak122/Leetcode/tree/master/1201-ugly-number-iii) |
